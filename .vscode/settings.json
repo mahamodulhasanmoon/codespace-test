@@ -1,4 +1,5 @@
 {
+  "task.allowAutomaticTasks": "on",
   "workbench.colorTheme": "Dracula Theme Soft",
   "workbench.iconTheme": "vscode-icons",
   "workbench.productIconTheme": "default",

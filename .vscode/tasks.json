@@ -1,0 +1,28 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Install workspace extensions (auto)",
+      "type": "shell",
+      "command": "sh",
+      "args": ["${workspaceFolder}/install-extensions.sh"],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "isBackground": false,
+      "problemMatcher": [],
+      "runOptions": {
+        "instanceLimit": 1,
+        "runOn": "folderOpen"
+      },
+      "presentation": {
+        "reveal": "silent",
+        "showReuseMessage": false,
+        "clear": true,
+        "close": true,
+        "echo": true,
+        "revealProblems": "never"
+      }
+    }
+  ]
+}

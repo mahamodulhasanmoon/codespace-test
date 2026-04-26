@@ -1,8 +1,8 @@
 {
   "recommendations": [
+    "vscode-icons-team.vscode-icons",
     "dracula-theme.theme-dracula",
     "PKief.material-icon-theme",
-    "vscode-icons-team.vscode-icons",
     "esbenp.prettier-vscode",
     "ecmel.vscode-html-css",
     "ritwickdey.LiveServer"
