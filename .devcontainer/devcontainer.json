@@ -10,9 +10,11 @@
         "editor.formatOnSave": true,
         "files.eol": "\n",
         "editor.defaultFormatter": "esbenp.prettier-vscode",
-        "workbench.colorTheme": "Dracula Soft"
+        "workbench.colorTheme": "Dracula Soft",
+        "workbench.iconTheme": "vscode-icons"
       },
       "extensions": [
+        "vscode-icons-team.vscode-icons",
         "dracula-theme.theme-dracula",
         "esbenp.prettier-vscode",
         "ecmel.vscode-html-css",
